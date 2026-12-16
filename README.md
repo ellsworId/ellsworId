@@ -4,8 +4,6 @@
 
 c+h always welcome x3
 
-i love tord🤤
+i love tord a Lot🤤
 
-ill do rhis in a bit woof
-
-kind of inactive here..........
+jll probably make this soon (never x_x)
